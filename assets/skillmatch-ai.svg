@@ -1,17 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="184" viewBox="0 0 560 184" role="img" aria-label="SkillMatch AI, Python  ·  TypeScript">
-<defs>
- <linearGradient id="bg" x1="0" x2="1" y1="0" y2=".4"><stop stop-color="#12162F"/><stop offset="1" stop-color="#154038"/></linearGradient>
- <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#91E998" opacity=".32"/></pattern>
-</defs>
-<rect width="560" height="184" rx="17" fill="url(#bg)"/>
-<path d="M310 0H543Q560 0 560 17V167Q560 184 543 184H310Z" fill="url(#grid)"/>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#91E998">
- <text x="27" y="82" font-size="43" font-weight="bold" letter-spacing="-1.3">SkillMatch AI</text>
- <text x="30" y="131" fill="#F4F3FF" font-size="26" font-weight="500">Python  ·  TypeScript</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="282" viewBox="0 0 640 282" role="img" aria-labelledby="name about">
+<title id="name">SkillMatch AI — Python  /  TypeScript</title>
+<desc id="about">Python ve makine öğrenmesi örneklerinin anlamsal uyum, zorunlu ve tercih edilen beceriler, deneyim, eğitim, anahtar sözcükler ve proje ilişkisi puanları.</desc>
+<rect width="640" height="282" fill="#292341"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="27" y="61" fill="#faf6ff" font-size="50" letter-spacing="-2" font-weight="700">SkillMatch AI</text>
+<text x="612" y="57" fill="#d2bfff" font-size="26" font-weight="500" text-anchor="end">Python  /  TypeScript</text>
+<path d="M29 246H611 M29 183.5H611 M29 121H611" fill="none" stroke="#504666" stroke-width="1.6" stroke-dasharray="4 6"/>
+<circle cx="43" cy="92" r="7" fill="#bda6ff" stroke="none" stroke-width="0"/>
+<text x="62" y="100" fill="#faf6ff" font-size="22" font-weight="550" text-anchor="start">Python</text>
+<circle cx="181" cy="92" r="7" fill="#f7c783" stroke="none" stroke-width="0"/>
+<text x="198" y="100" fill="#faf6ff" font-size="22" font-weight="550" text-anchor="start">Makine öğrenmesi</text>
+<path d="M43 156.6V246h27V156.6Z" fill="#bda6ff" stroke="none" stroke-width="0" />
+<path d="M73 182.9V246h27V182.9Z" fill="#f7c783" stroke="none" stroke-width="0" />
+<path d="M125 122.9V246h27V122.9Z" fill="#bda6ff" stroke="none" stroke-width="0" />
+<path d="M155 185.5V246h27V185.5Z" fill="#f7c783" stroke="none" stroke-width="0" />
+<path d="M207 168.6V246h27V168.6Z" fill="#bda6ff" stroke="none" stroke-width="0" />
+<path d="M237 246V246h27V246Z" fill="#f7c783" stroke="none" stroke-width="0" />
+<path d="M289 121V246h27V121Z" fill="#bda6ff" stroke="none" stroke-width="0" />
+<path d="M319 123V246h27V123Z" fill="#f7c783" stroke="none" stroke-width="0" />
+<path d="M371 121V246h27V121Z" fill="#bda6ff" stroke="none" stroke-width="0" />
+<path d="M401 152.3V246h27V152.3Z" fill="#f7c783" stroke="none" stroke-width="0" />
+<path d="M453 205.9V246h27V205.9Z" fill="#bda6ff" stroke="none" stroke-width="0" />
+<path d="M483 185.9V246h27V185.9Z" fill="#f7c783" stroke="none" stroke-width="0" />
+<path d="M535 189.3V246h27V189.3Z" fill="#bda6ff" stroke="none" stroke-width="0" />
+<path d="M565 213.3V246h27V213.3Z" fill="#f7c783" stroke="none" stroke-width="0" />
+<text x="606" y="101" fill="#d2bfff" font-size="21" font-weight="550" text-anchor="end">7 ölçüt</text>
+<path d="M29 247H611" stroke="#796e98" stroke-width="2"/>
 </g>
-<g color="#91E998" transform="translate(442 93) scale(.94)"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-<rect x="-60" y="-59" width="87" height="114" rx="11" fill="#173537"/>
-<circle cx="-31" cy="-29" r="9"/><path d="M-47-6Q-32-28-15-6M-4-34H12M-4-23H6M-44 13H8M-44 26H-13M-44 39H-24"/>
-<circle cx="30" cy="16" r="33" fill="#204739"/><path d="M15 15L26 26 47 4" stroke="#C0FFCE" stroke-width="6"/><path d="M54 40L76 62" stroke-width="10"/>
-</g></g>
 </svg>

@@ -11,32 +11,32 @@ Hacettepe Üniversitesi’nde **Bilgisayar Mühendisliği** okuyorum. Drone foto
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mertey19/groundstation"><img width="100%" src="./assets/groundstation.svg" alt="Groundstation – Unity  ·  C#" /></a>
-      <p><a href="https://github.com/mertey19/groundstation"><strong>Groundstation</strong></a> · İHA ve rover telemetrisini aynı haritada izliyor, kayıtları tekrar oynatıp uçuş rotalarını karşılaştırıyorum.</p>
+      <a href="https://github.com/mertey19/groundstation"><img width="100%" src="./assets/groundstation.svg" alt="Groundstation — Unity ve C#. Dört noktadan geçen örnek uçuş rotası." /></a>
+      <p>İHA ve rover rotalarını aynı haritada izliyorum. Kayıtları tekrar oynatıp karşılaştırabiliyorum.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mertey19/gazebo"><img width="100%" src="./assets/gazebo.svg" alt="Gazebo – ROS 2  ·  Python" /></a>
-      <p><a href="https://github.com/mertey19/gazebo"><strong>Gazebo</strong></a> · Simülasyonda drone sahayı tarıyor. Rover, haritada belirlenen hedefe gidip QR kodunu kamerasıyla doğruluyor.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mertey19/digitaltwin"><img width="100%" src="./assets/digitaltwin.svg" alt="Digital Twin – Three.js  ·  OpenCV" /></a>
-      <p><a href="https://github.com/mertey19/digitaltwin"><strong>Digital Twin</strong></a> · Drone fotoğraflarından oluşturduğum arazi modelini ve canlı telemetriyi tarayıcıda bir araya getiriyorum.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mertey19/skillmatch-ai"><img width="100%" src="./assets/skillmatch-ai.svg" alt="SkillMatch AI – Python  ·  TypeScript" /></a>
-      <p><a href="https://github.com/mertey19/skillmatch-ai"><strong>SkillMatch AI</strong></a> · Bir özgeçmişin ilanla nerede örtüştüğünü, hangi becerilerin eksik kaldığını ve puanın nasıl oluştuğunu gösteriyor.</p>
+      <a href="https://github.com/mertey19/gazebo"><img width="100%" src="./assets/gazebo.svg" alt="Gazebo — ROS 2 ve Python. İki engel ve üç hedefle görev alanı." /></a>
+      <p>Drone hedefi buluyor. Rover, engellerin çevresinden dolaşıp hedefteki QR kodunu doğruluyor.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mertey19/circuitlens"><img width="100%" src="./assets/circuitlens.svg" alt="CircuitLens – Dart  ·  SymPy" /></a>
-      <p><a href="https://github.com/mertey19/circuitlens"><strong>CircuitLens</strong></a> · Fotoğraftaki devreyi sembolik olarak çözüyor. Hesap adımlarını ve karşılık gelen MATLAB kodunu gösteriyor.</p>
+      <a href="https://github.com/mertey19/digitaltwin"><img width="100%" src="./assets/digitaltwin.svg" alt="Digital Twin — Three.js ve OpenCV. Arazi modelini temsil eden yüzey." /></a>
+      <p>Drone fotoğraflarından ürettiğim 3B araziyi ve telemetriyi tarayıcıda gösteriyorum.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mertey19/cpforge"><img width="100%" src="./assets/cpforge.svg" alt="CPForge – C++17  ·  LoRA" /></a>
-      <p><a href="https://github.com/mertey19/cpforge"><strong>CPForge</strong></a> · Yerel bir dil modeline C++17 çözümleri ürettiriyor, sonuçları Docker içinde derleyip test ediyorum.</p>
+      <a href="https://github.com/mertey19/skillmatch-ai"><img width="100%" src="./assets/skillmatch-ai.svg" alt="SkillMatch AI — Python ve TypeScript. İki örnek eşleşmenin yedi ölçütte karşılaştırması." /></a>
+      <p>Özgeçmiş ile ilanın hangi noktalarda örtüştüğünü yedi ölçüte göre açıklıyor.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mertey19/circuitlens"><img width="100%" src="./assets/circuitlens.svg" alt="CircuitLens — Dart ve SymPy. 12 V girişli gerilim bölücü." /></a>
+      <p>Devre fotoğrafından denklemleri çıkarıyor, çözüm adımlarını ve MATLAB kodunu gösteriyor.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mertey19/cpforge"><img width="100%" src="./assets/cpforge.svg" alt="CPForge — C++17 ve LoRA. Modelin eğitim kaybı eğrisi." /></a>
+      <p>Yerel modelin ürettiği C++17 çözümlerini Docker içinde derleyip test ediyorum.</p>
     </td>
   </tr>
 </table>
