@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="184" viewBox="0 0 560 184" role="img" aria-label="SkillMatch AI, Python  ·  TypeScript">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2=".4"><stop stop-color="#12162F"/><stop offset="1" stop-color="#154038"/></linearGradient>
+ <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#91E998" opacity=".32"/></pattern>
+</defs>
+<rect width="560" height="184" rx="17" fill="url(#bg)"/>
+<path d="M310 0H543Q560 0 560 17V167Q560 184 543 184H310Z" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#91E998">
+ <text x="27" y="82" font-size="43" font-weight="bold" letter-spacing="-1.3">SkillMatch AI</text>
+ <text x="30" y="131" fill="#F4F3FF" font-size="26" font-weight="500">Python  ·  TypeScript</text>
+</g>
+<g color="#91E998" transform="translate(442 93) scale(.94)"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-60" y="-59" width="87" height="114" rx="11" fill="#173537"/>
+<circle cx="-31" cy="-29" r="9"/><path d="M-47-6Q-32-28-15-6M-4-34H12M-4-23H6M-44 13H8M-44 26H-13M-44 39H-24"/>
+<circle cx="30" cy="16" r="33" fill="#204739"/><path d="M15 15L26 26 47 4" stroke="#C0FFCE" stroke-width="6"/><path d="M54 40L76 62" stroke-width="10"/>
+</g></g>
+</svg>

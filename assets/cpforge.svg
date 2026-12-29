@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="184" viewBox="0 0 560 184" role="img" aria-label="CPForge, C++17  ·  LoRA">
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2=".4"><stop stop-color="#12162F"/><stop offset="1" stop-color="#183764"/></linearGradient>
+ <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#7FCBFF" opacity=".32"/></pattern>
+</defs>
+<rect width="560" height="184" rx="17" fill="url(#bg)"/>
+<path d="M310 0H543Q560 0 560 17V167Q560 184 543 184H310Z" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#7FCBFF">
+ <text x="27" y="82" font-size="43" font-weight="bold" letter-spacing="-1.3">CPForge</text>
+ <text x="30" y="131" fill="#F4F3FF" font-size="26" font-weight="500">C++17  ·  LoRA</text>
+</g>
+<g color="#7FCBFF" transform="translate(442 93) scale(.94)"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-73" y="-54" width="145" height="108" rx="12" fill="#152D53"/><path d="M-72-27H72"/><g fill="currentColor"><circle cx="-55" cy="-40" r="2"/><circle cx="-42" cy="-40" r="2"/><circle cx="-29" cy="-40" r="2"/></g>
+<path d="M-25-5L-46 12-25 29M25-5L46 12 25 29M7-10L-7 34" stroke-width="6"/><path d="M55-53l7-20 7 20 19 6-19 6-7 20-7-20-19-6Z" fill="#D9F5FF" stroke="#D9F5FF"/>
+</g></g>
+</svg>

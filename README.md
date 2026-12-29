@@ -1,160 +1,132 @@
-<div align="center">
+![Mert Erdoğan Yıldırım · Ankara, Türkiye](./assets/anka.svg)
 
-# WHO IS MERT?
+<p align="center">
+  <a href="https://www.merterdoganyildirim.com.tr"><img src="./assets/portfolio.svg" width="29%" alt="Portföy" /></a>&nbsp; <a href="https://github.com/mertey19"><img src="./assets/github.svg" width="29%" alt="GitHub" /></a>&nbsp; <a href="mailto:merterdoganyildirim@gmail.com"><img src="./assets/mail.svg" width="29%" alt="E-posta" /></a>
+</p>
 
-<hr>
+Hacettepe Üniversitesi’nde **Bilgisayar Mühendisliği** okuyorum. Drone fotoğraflarından 3B arazi modelleri çıkarıyorum. ROS 2’de bir drone ve bir rover’ın birlikte çalıştığı görevler tasarlıyorum.
 
-**Computer Engineering Student | Ground Station · Digital Twin · Software**
+## Seçtiğim projeler
 
-<br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mertey19/groundstation"><img width="100%" src="./assets/groundstation.svg" alt="Groundstation – Unity  ·  C#" /></a>
+      <p><a href="https://github.com/mertey19/groundstation"><strong>Groundstation</strong></a> · İHA ve rover telemetrisini aynı haritada izliyor, kayıtları tekrar oynatıp uçuş rotalarını karşılaştırıyorum.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mertey19/gazebo"><img width="100%" src="./assets/gazebo.svg" alt="Gazebo – ROS 2  ·  Python" /></a>
+      <p><a href="https://github.com/mertey19/gazebo"><strong>Gazebo</strong></a> · Simülasyonda drone sahayı tarıyor. Rover, haritada belirlenen hedefe gidip QR kodunu kamerasıyla doğruluyor.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mertey19/digitaltwin"><img width="100%" src="./assets/digitaltwin.svg" alt="Digital Twin – Three.js  ·  OpenCV" /></a>
+      <p><a href="https://github.com/mertey19/digitaltwin"><strong>Digital Twin</strong></a> · Drone fotoğraflarından oluşturduğum arazi modelini ve canlı telemetriyi tarayıcıda bir araya getiriyorum.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mertey19/skillmatch-ai"><img width="100%" src="./assets/skillmatch-ai.svg" alt="SkillMatch AI – Python  ·  TypeScript" /></a>
+      <p><a href="https://github.com/mertey19/skillmatch-ai"><strong>SkillMatch AI</strong></a> · Bir özgeçmişin ilanla nerede örtüştüğünü, hangi becerilerin eksik kaldığını ve puanın nasıl oluştuğunu gösteriyor.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mertey19/circuitlens"><img width="100%" src="./assets/circuitlens.svg" alt="CircuitLens – Dart  ·  SymPy" /></a>
+      <p><a href="https://github.com/mertey19/circuitlens"><strong>CircuitLens</strong></a> · Fotoğraftaki devreyi sembolik olarak çözüyor. Hesap adımlarını ve karşılık gelen MATLAB kodunu gösteriyor.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mertey19/cpforge"><img width="100%" src="./assets/cpforge.svg" alt="CPForge – C++17  ·  LoRA" /></a>
+      <p><a href="https://github.com/mertey19/cpforge"><strong>CPForge</strong></a> · Yerel bir dil modeline C++17 çözümleri ürettiriyor, sonuçları Docker içinde derleyip test ediyorum.</p>
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com/mertey19">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-&nbsp;
-<a href="https://www.merterdoganyildirim.com.tr">
-  <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-</a>
-&nbsp;
-<a href="mailto:merterdoganyildirim@gmail.com">
-  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<details>
+<summary><strong>Yer istasyonunun içinde ne var?</strong></summary>
 
-<br><br>
+Unity 2022.3.62f3 ve Mapbox ile uydu, sokak ve 3B harita görünümleri arasında geçiş yapabiliyorum. Haritada rota çizip aracın konumunu izliyorum. `upload_route` için `applied` yanıtı gelmeden `start_mission` komutunu göndermiyorum.
 
-<img src="https://img.shields.io/badge/Unity-2022.3.62f3-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity 2022.3.62f3" />
-<img src="https://img.shields.io/badge/C%23-000000?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Kotlin-000000?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Dart-000000?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-<img src="https://img.shields.io/badge/ROS%202-000000?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
-<img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
-<img src="https://img.shields.io/badge/SQLite-000000?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-<img src="https://img.shields.io/badge/UDP%20%2F%20TCP-000000?style=flat-square" alt="UDP/TCP" />
+- **Telemetri** · JSON mesajları için UDP 19090, 19091 ve 19092. Renkli nokta bulutu için TCP 19093 ve `simurgh-live-map/1`.
+- **Hareket** · `hold`, `set_speed`, `set_altitude`, `rtl` ve `emergency_stop`. Rover için iki boyutlu ızgarada sınırlı engelden kaçınma.
+- **İnceleme** · RealSense ve RTAB-Map için ROS 2 köprüleri, ORB-SLAM3 ile yörünge karşılaştırması ve JSONL kayıtlarını tekrar oynatma.
 
-</div>
+Şu ana kadarki testlerimi yerel ortamda ve loopback bağlantısıyla yaptım. Jetson, RealSense ve uçuş kontrolcüsünü birlikte gerçek uçuşta henüz doğrulamadım.
 
-```bash
-mert@github:~$ git clone https://github.com/mertey19/mertey19.git
+</details>
 
-Cloning into 'mertey19'...
-remote: Enumerating objects: 100% (12/12), done.
-remote: Counting objects: 100% (12/12), done.
-remote: Compressing objects: 100% (12/12), done.
-Receiving objects: 100% (12/12), done.
-Resolving deltas: 100% (12/12), done.
+## Kullandığım araçlar
 
-mert@github:~$ cd mertey19
-mert@github:~/mertey19$ cat README.md
+- **Yazılım** &nbsp; C# · Python · TypeScript · Java · C++ · Kotlin · Dart
+- **Robotik ve grafik** &nbsp; Unity · ROS 2 · Gazebo · Mapbox · OpenCV · Three.js
+- **Veri ve iletişim** &nbsp; PostgreSQL · SQLite · UDP · TCP · WebSocket
 
-╭──────────────────────────────────────────────────────────────────╮
-│                            M E R T                               │
-│                                                                  │
-│      Computer Engineering Student | Digital Twin · Software      │
-│                       Ankara, Türkiye                            │
-╰──────────────────────────────────────────────────────────────────╯
+<details>
+<summary><strong>Proje dizini</strong> · Robotik, yapay zekâ, mobil, masaüstü ve web</summary>
 
-Hacettepe Bilgisayar Mühendisliği.
-Public repos: 44  |  featured: groundstation, gazebo, digitaltwin,
-skillmatch-ai, circuitlens, cpforge
-Unity 2022.3.62f3 ground station — UDP 19090/19091/19092, TCP 19093
-commands: upload_route start_mission hold set_speed set_altitude rtl
-          emergency_stop
-Hardware flight chain (Jetson / RealSense / FC) is not claimed proven.
+#### Robotik ve simülasyon
 
-mert@github:~/mertey19$ ls ~/projects
+- [groundstation](https://github.com/mertey19/groundstation) · Unity ile İHA ve rover yer istasyonu
+- [gazebo](https://github.com/mertey19/gazebo) · ROS 2 ile keşif, QR okuma ve rover görevi
+- [digitaltwin](https://github.com/mertey19/digitaltwin) · Drone fotoğraflarından tarayıcıda 3B arazi modeli
 
-robotics/     groundstation  gazebo  digitaltwin
-ai-data/      skillmatch-ai  circuitlens  cpforge  streamlit
-              ai-job-market-intelligence-platform  eyesart
-              duplicatephotofinder
-desktop/      student-planner  pdfmanager  warranty-and-receipt-tracker
-              java-smart-file-organizer  Smart-File-Organizer
-              bankcore-lite  yt-playlist-manager-pro
-              study-coach-planner-to-universty-exam
-              grade-calculator-javafx  spotifyfx-player  txt-comparator
-              MP3  devmanager
-mobile/       finwallet-android  n-bet-ieczane
-web/          mertey19.github.io  tekstil  c-mlek  nakliye  generator
-              alperen  ari  gen-kalem  kolej  ahsap
-              gurbuz-govrek-website  law  sneaker  k-biwebsite
-              dodo-website  doctor-clinic  bayram-mesaj-
-              rock-paper-scissors-web
-profile/      mertey19
+#### Yapay zekâ ve görüntü işleme
 
-mert@github:~/mertey19$ _
-```
+- [skillmatch-ai](https://github.com/mertey19/skillmatch-ai) · Özgeçmiş ve iş ilanı karşılaştırması
+- [circuitlens](https://github.com/mertey19/circuitlens) · Görüntüden devre analizi ve sembolik çözüm
+- [cpforge](https://github.com/mertey19/cpforge) · Yerel modelle C++17 çözümü üretme ve değerlendirme
+- [streamlit](https://github.com/mertey19/streamlit) · FinGuard AI ile finansal risk ve anomali inceleme
+- [ai-job-market-intelligence-platform](https://github.com/mertey19/ai-job-market-intelligence-platform) · İş ilanlarından maaş ve kıdem tahmini
+- [eyesart](https://github.com/mertey19/eyesart) · İris fotoğraflarını baskıya hazırlama
+- [duplicatephotofinder](https://github.com/mertey19/duplicatephotofinder) · Aynı ve benzer fotoğrafları bulma
 
-## Featured
+#### Sistemler ve mobil
 
-**[groundstation](https://github.com/mertey19/groundstation)** · C# · Unity 2022.3.62f3  
-Yer istasyonu + dijital ikiz. Mapbox uydu/sokak/3D harita, waypoint ve polygon survey, İHA/rover JSON telemetrisi (UDP 19090), komut/ACK yaşam döngüsü (`upload_route` → `applied` olmadan `start_mission` yok), rover için sınırlı 2D grid dolanma, TCP 19093 renkli nokta bulutu (`simurgh-live-map/1`), RealSense/RTAB-Map ROS 2 köprü dosyaları, ORB-SLAM3 yörünge karşılaştırması, JSONL kayıt/replay. Yerel regresyon ve loopback testleri var; gerçek kamera–Jetson–uçuş zinciri doğrulanmadı.
+- [pixeltrace](https://github.com/mertey19/pixeltrace) · RISC-V komutlarını pikselden geriye doğru izleyen hata ayıklayıcı
+- [racelab](https://github.com/mertey19/racelab) · Go ve PostgreSQL ile eşzamanlı rezervasyon deneyi
+- [finwallet-android](https://github.com/mertey19/finwallet-android) · Fiş okuma ve çevrimdışı harcama takibi
+- [n-bet-ieczane](https://github.com/mertey19/n-bet-ieczane) · Konuma göre nöbetçi eczane arayan Flutter prototipi
 
-**[gazebo](https://github.com/mertey19/gazebo)** · Python · ROS 2  
-Scout İHA bilinmeyen sahayı haritalar, yer istasyonlarındaki QR kodları okur, operatörün istediği hedefe rover için çarpışmasız rota üretir; rover kendi kamerasıyla kodu doğrular. `ros2 launch mission_bringup mission.launch.py` — hedef konum önceden verilmez.
+#### Masaüstü ve yardımcı araçlar
 
-**[digitaltwin](https://github.com/mertey19/digitaltwin)** · HTML / Python  
-Tarayıcıda drone fotoğraflarından 3B saha: mozaik + DSM, Three.js sahne, canlı telemetri ve alarm paneli. OpenCV ve WebSocket hattı README’de.
+- [student-planner](https://github.com/mertey19/student-planner) · Akademik teslim tarihlerini takip eden JavaFX uygulaması
+- [warranty-and-receipt-tracker](https://github.com/mertey19/warranty-and-receipt-tracker) · Garanti belgeleri ve fişler için arşiv
+- [bankcore-lite](https://github.com/mertey19/bankcore-lite) · Eğitim amaçlı banka simülasyonu
+- [grade-calculator-javafx](https://github.com/mertey19/grade-calculator-javafx) · Ağırlıklı not ve dönem ortalaması hesabı
+- [spotifyfx-player](https://github.com/mertey19/spotifyfx-player) · JavaFX ile yerel müzik oynatıcı
+- [java-smart-file-organizer](https://github.com/mertey19/java-smart-file-organizer) · Önizleme ve geri alma destekli dosya düzenleyici
+- [Smart-File-Organizer](https://github.com/mertey19/Smart-File-Organizer) · Python ile klasör izleme ve dosya sınıflandırma
+- [pdfmanager](https://github.com/mertey19/pdfmanager) · PDF önizleme, birleştirme, bölme ve metin çıkarma
+- [yt-playlist-manager-pro](https://github.com/mertey19/yt-playlist-manager-pro) · YouTube oynatma listelerinden PDF arşivi
+- [study-coach-planner-to-universty-exam](https://github.com/mertey19/study-coach-planner-to-universty-exam) · TYT ve AYT için haftalık çalışma planı
+- [txt-comparator](https://github.com/mertey19/txt-comparator) · Metin farklarını yan yana gösteren Electron uygulaması
+- [MP3](https://github.com/mertey19/MP3) · Şarkı arama, önizleme ve yerel oynatma
+- [devmanager](https://github.com/mertey19/devmanager) · Proje fikirleri, görevler ve GitHub takibi
 
-**[skillmatch-ai](https://github.com/mertey19/skillmatch-ai)** · Python / TypeScript  
-CV–iş ilanı eşleştirme: yedi açıklanabilir alt skor, kanıtlı eşleşen/eksik beceriler, yerel NLP. React + FastAPI; anahtar kelime sayımı veya tek kosinüs skoru değil.
+#### Web ve portföy
 
-**[circuitlens](https://github.com/mertey19/circuitlens)** · Python / Dart  
-Devreyi fotoğraf veya çizimden alıp sembolik çözer. Sayısal sonuç SymPy solver’dan gelir, LLM’den değil; adım adım açıklama ve MATLAB kodu üretir.
+- [mertey19.github.io](https://github.com/mertey19/mertey19.github.io) · Kişisel portföy
+- [ymm](https://github.com/mertey19/ymm) · Karen YMM sitesi ve yönetim paneli
+- [akvaryum](https://github.com/mertey19/akvaryum) · Akvaryum kataloğu ve WhatsApp sipariş akışı
+- [quota](https://github.com/mertey19/quota) · QUATA için iki dilli ürün kataloğu
+- [doctor-clinic](https://github.com/mertey19/doctor-clinic) · Klinik tanıtım sitesi
+- [bayram-mesaj-](https://github.com/mertey19/bayram-mesaj-) · Bayram mesajı uygulaması
+- [rock-paper-scissors-web](https://github.com/mertey19/rock-paper-scissors-web) · Taş, kâğıt, makas oyunu
+- [tekstil](https://github.com/mertey19/tekstil) · Mikrofiber ürün kataloğu
+- [c-mlek](https://github.com/mertey19/c-mlek) · Tarsus Çömlekçilik için ürün vitrini
+- [nakliye](https://github.com/mertey19/nakliye) · Nakliye teklifi ve iletişim sayfası
+- [generator](https://github.com/mertey19/generator) · Jeneratör satış, kiralama ve servis sitesi
+- [alperen](https://github.com/mertey19/alperen) · Birebir matematik dersleri
+- [ari](https://github.com/mertey19/ari) · Kurs kütüphanesi ve eğitim kaynakları
+- [gen-kalem](https://github.com/mertey19/gen-kalem) · Eğitim kurumu sitesi ve blog
+- [kolej](https://github.com/mertey19/kolej) · Özel okul tanıtım sitesi
+- [ahsap](https://github.com/mertey19/ahsap) · Açık hava sınıfları ve ahşap mobilya
+- [gurbuz-govrek-website](https://github.com/mertey19/gurbuz-govrek-website) · Eğitim ve YKS tercih danışmanlığı
+- [law](https://github.com/mertey19/law) · Hukuk bürosu sitesi
+- [sneaker](https://github.com/mertey19/sneaker) · Lastikçi için hizmet ve iletişim sayfası
+- [k-biwebsite](https://github.com/mertey19/k-biwebsite) · Kişisel portföy ve özgeçmiş
+- [dodo-website](https://github.com/mertey19/dodo-website) · Akdeniz Kasabı ürün vitrini
+- [mertey19](https://github.com/mertey19/mertey19) · Bu profilin kaynak dosyaları
 
-**[cpforge](https://github.com/mertey19/cpforge)** · Python  
-Yerel Qwen2.5-Coder-0.5B + LoRA ile C++17 üretimi; isteğe bağlı Docker içinde çalıştırılabilir değerlendirme. Deneysel — üretilen kodun derleneceği veya sorunu çözeceği garanti edilmez.
+</details>
 
-## All public repositories
-
-44 public repo. Private repo yok sayılmaz, README’ye yazılmaz. Fork / arşiv yok.
-
-| Repo | What it is | Lang |
-| --- | --- | --- |
-| [groundstation](https://github.com/mertey19/groundstation) | Unity yer istasyonu, UDP/TCP twin, Mapbox, SLAM izi | C# |
-| [gazebo](https://github.com/mertey19/gazebo) | ROS 2 otonom İHA + rover QR görevi | Python |
-| [digitaltwin](https://github.com/mertey19/digitaltwin) | Drone mozaiğinden tarayıcı 3B dijital ikiz | HTML |
-| [skillmatch-ai](https://github.com/mertey19/skillmatch-ai) | Açıklanabilir CV–ilan eşleştirme (FastAPI, React, yerel NLP) | Python |
-| [circuitlens](https://github.com/mertey19/circuitlens) | Fotoğraftan devre tanıma + SymPy çözücü | Python |
-| [cpforge](https://github.com/mertey19/cpforge) | Yerel Qwen LoRA, Docker’da C++ değerlendirme | Python |
-| [streamlit](https://github.com/mertey19/streamlit) | FinGuard AI — Streamlit finansal risk / anomali panosu (KKB hackathon, DataPulse) | Python |
-| [ai-job-market-intelligence-platform](https://github.com/mertey19/ai-job-market-intelligence-platform) | İş ilanlarından maaş/kıdem tahmini; XGBoost, SHAP, Streamlit | Python |
-| [eyesart](https://github.com/mertey19/eyesart) | Göz fotoğrafından baskıya iris sanatı; PySide6, OpenCV, SQLite. Biyometrik kimlik yok | Python |
-| [duplicatephotofinder](https://github.com/mertey19/duplicatephotofinder) | SHA-256 + DCT perceptual hash ile kopya fotoğraf; C++17, Qt 6, OpenCV | C++ |
-| [finwallet-android](https://github.com/mertey19/finwallet-android) | Offline-first harcama; CameraX + ML Kit fiş OCR, Room, Compose | Kotlin |
-| [n-bet-ieczane](https://github.com/mertey19/n-bet-ieczane) | Nöbetçi Eczanem — konumdan nöbetçi eczane (Flutter). Üretim öncesi beta; varsayılan demo veri | Dart |
-| [student-planner](https://github.com/mertey19/student-planner) | Akademik teslim tarihleri; Java 21, JavaFX, SQLite, JUnit 5 | Java |
-| [warranty-and-receipt-tracker](https://github.com/mertey19/warranty-and-receipt-tracker) | Garanti / fiş takibi; Java 21, JavaFX, SQLite, PDFBox | Java |
-| [bankcore-lite](https://github.com/mertey19/bankcore-lite) | Eğitim amaçlı banka simülasyonu (gerçek ödeme yok); JavaFX, BCrypt, PDFBox | Java |
-| [grade-calculator-javafx](https://github.com/mertey19/grade-calculator-javafx) | Ağırlıklı not / GPA; Java 17, JavaFX, çok tema | Java |
-| [spotifyfx-player](https://github.com/mertey19/spotifyfx-player) | Yerel MP3 kitaplığı; koyu JavaFX oynatıcı | Java |
-| [java-smart-file-organizer](https://github.com/mertey19/java-smart-file-organizer) | Klasör sınıflandırma, önizleme, undo; Java 17 Swing | Java |
-| [Smart-File-Organizer](https://github.com/mertey19/Smart-File-Organizer) | Aynı işin Python sürümü; CustomTkinter, watchdog, pytest | Python |
-| [pdfmanager](https://github.com/mertey19/pdfmanager) | PDF birleştir / böl / metin / önizleme; CustomTkinter, pypdf, PyMuPDF | Python |
-| [yt-playlist-manager-pro](https://github.com/mertey19/yt-playlist-manager-pro) | YouTube API ile playlist ve açıklamalardan PDF arşivi; Tkinter | Python |
-| [study-coach-planner-to-universty-exam](https://github.com/mertey19/study-coach-planner-to-universty-exam) | TYT/AYT haftalık plan ve net takibi; Python, Tkinter, JSON | Python |
-| [txt-comparator](https://github.com/mertey19/txt-comparator) | Yan yana metin farkı (WinMerge tarzı); Electron | JavaScript |
-| [MP3](https://github.com/mertey19/MP3) | Şarkı/sanatçı arama + yasal önizleme + yerel dosya; React 18, Vite, Zustand | TypeScript |
-| [devmanager](https://github.com/mertey19/devmanager) | Fikir / todo / GitHub proje paneli; Next.js, Supabase, Electron | TypeScript |
-| [doctor-clinic](https://github.com/mertey19/doctor-clinic) | Klinik tanıtım sitesi; Next.js, Tailwind, Prisma fallback veri | TypeScript |
-| [bayram-mesaj-](https://github.com/mertey19/bayram-mesaj-) | Next.js bayram mesajı uygulaması | TypeScript |
-| [rock-paper-scissors-web](https://github.com/mertey19/rock-paper-scissors-web) | Tek dosyalık taş-kağıt-makas; HTML/CSS/JS | HTML |
-| [mertey19.github.io](https://github.com/mertey19/mertey19.github.io) | Kişisel portföy (Hacettepe BM). Site: merterdoganyildirim.com.tr | HTML |
-| [tekstil](https://github.com/mertey19/tekstil) | Mikrofiber Deposu ürün kataloğu; Next.js, Tailwind, WhatsApp sipariş | TypeScript |
-| [c-mlek](https://github.com/mertey19/c-mlek) | Tarsus Çömlekçilik — el yapımı terracotta vitrin; Next.js 16 (README yok, `app/layout.tsx`) | TypeScript |
-| [nakliye](https://github.com/mertey19/nakliye) | Kansu Can Nakliye — arama → telefon/WhatsApp/teklif hunisi | TypeScript |
-| [generator](https://github.com/mertey19/generator) | Erensan Jeneratör — Mersin satış/kiralama/servis (statik HTML; README yok) | HTML |
-| [alperen](https://github.com/mertey19/alperen) | Alperen Gövrek — Denizli birebir matematik tanıtım sitesi | TypeScript |
-| [ari](https://github.com/mertey19/ari) | Bilgili Arı Kurs Kütüphanesi (Mersin); Next.js 16, Tailwind v4 | TypeScript |
-| [gen-kalem](https://github.com/mertey19/gen-kalem) | Genç Kalem Eğitim Kurumları kurumsal site + blog | TypeScript |
-| [kolej](https://github.com/mertey19/kolej) | Özel Kıvılcım Koleji (Tarsus) Next.js sitesi | TypeScript |
-| [ahsap](https://github.com/mertey19/ahsap) | Teker Ahşap — açık hava sınıfı / Montessori mobilya | TypeScript |
-| [gurbuz-govrek-website](https://github.com/mertey19/gurbuz-govrek-website) | Gürbüz Gövrek eğitim ve YKS tercih danışmanlığı | TypeScript |
-| [law](https://github.com/mertey19/law) | Av. Abdurrahman Akkaş — SSG avukat sitesi; Next.js 16 | TypeScript |
-| [sneaker](https://github.com/mertey19/sneaker) | Mersin Lastikçi kurumsal site; formlar WhatsApp’a gider, backend yok | TypeScript |
-| [k-biwebsite](https://github.com/mertey19/k-biwebsite) | Kubilay Kendirci tek sayfa portföy/CV | TypeScript |
-| [dodo-website](https://github.com/mertey19/dodo-website) | Akdeniz Kasabı çok sayfalı tanıtım sitesi | TypeScript |
-| [mertey19](https://github.com/mertey19/mertey19) | Bu profil README deposu | — |
+[GitHub’daki tüm depolarım ↗](https://github.com/mertey19?tab=repositories)
