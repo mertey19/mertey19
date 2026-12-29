@@ -102,30 +102,10 @@ Unity 2022.3.62f3 ve Mapbox ile uydu, sokak ve 3B harita görünümleri arasınd
 - [MP3](https://github.com/mertey19/MP3) · Şarkı arama, önizleme ve yerel oynatma
 - [devmanager](https://github.com/mertey19/devmanager) · Proje fikirleri, görevler ve GitHub takibi
 
-#### Web ve portföy
+#### Web uygulamaları
 
-- [mertey19.github.io](https://github.com/mertey19/mertey19.github.io) · Kişisel portföy
-- [ymm](https://github.com/mertey19/ymm) · Karen YMM sitesi ve yönetim paneli
-- [akvaryum](https://github.com/mertey19/akvaryum) · Akvaryum kataloğu ve WhatsApp sipariş akışı
-- [quota](https://github.com/mertey19/quota) · QUATA için iki dilli ürün kataloğu
-- [doctor-clinic](https://github.com/mertey19/doctor-clinic) · Klinik tanıtım sitesi
 - [bayram-mesaj-](https://github.com/mertey19/bayram-mesaj-) · Bayram mesajı uygulaması
 - [rock-paper-scissors-web](https://github.com/mertey19/rock-paper-scissors-web) · Taş, kâğıt, makas oyunu
-- [tekstil](https://github.com/mertey19/tekstil) · Mikrofiber ürün kataloğu
-- [c-mlek](https://github.com/mertey19/c-mlek) · Tarsus Çömlekçilik için ürün vitrini
-- [nakliye](https://github.com/mertey19/nakliye) · Nakliye teklifi ve iletişim sayfası
-- [generator](https://github.com/mertey19/generator) · Jeneratör satış, kiralama ve servis sitesi
-- [alperen](https://github.com/mertey19/alperen) · Birebir matematik dersleri
-- [ari](https://github.com/mertey19/ari) · Kurs kütüphanesi ve eğitim kaynakları
-- [gen-kalem](https://github.com/mertey19/gen-kalem) · Eğitim kurumu sitesi ve blog
-- [kolej](https://github.com/mertey19/kolej) · Özel okul tanıtım sitesi
-- [ahsap](https://github.com/mertey19/ahsap) · Açık hava sınıfları ve ahşap mobilya
-- [gurbuz-govrek-website](https://github.com/mertey19/gurbuz-govrek-website) · Eğitim ve YKS tercih danışmanlığı
-- [law](https://github.com/mertey19/law) · Hukuk bürosu sitesi
-- [sneaker](https://github.com/mertey19/sneaker) · Lastikçi için hizmet ve iletişim sayfası
-- [k-biwebsite](https://github.com/mertey19/k-biwebsite) · Kişisel portföy ve özgeçmiş
-- [dodo-website](https://github.com/mertey19/dodo-website) · Akdeniz Kasabı ürün vitrini
-- [mertey19](https://github.com/mertey19/mertey19) · Bu profilin kaynak dosyaları
 
 </details>
 
