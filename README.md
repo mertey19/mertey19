@@ -1,7 +1,7 @@
 ![Mert Erdoğan Yıldırım · Ankara, Türkiye](./assets/anka.svg)
 
 <p align="center">
-  <a href="https://www.merterdoganyildirim.com.tr"><img src="./assets/portfolio.svg" width="29%" alt="Portföy" /></a>&nbsp; <a href="https://github.com/mertey19"><img src="./assets/github.svg" width="29%" alt="GitHub" /></a>&nbsp; <a href="mailto:merterdoganyildirim@gmail.com"><img src="./assets/mail.svg" width="29%" alt="E-posta" /></a>
+  <a href="https://www.merterdoganyildirim.com.tr"><img src="./assets/portfolio.svg" width="31%" alt="Portföy" /></a>&nbsp;<a href="https://github.com/mertey19"><img src="./assets/github.svg" width="31%" alt="GitHub" /></a>&nbsp;<a href="mailto:merterdoganyildirim@gmail.com"><img src="./assets/mail.svg" width="31%" alt="E-posta" /></a>
 </p>
 
 Hacettepe Üniversitesi’nde **Bilgisayar Mühendisliği** okuyorum. Drone fotoğraflarından 3B arazi modelleri çıkarıyorum. ROS 2’de bir drone ve bir rover’ın birlikte çalıştığı görevler tasarlıyorum.

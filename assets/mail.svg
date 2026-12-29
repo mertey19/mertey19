@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="172" height="48" viewBox="0 0 172 48" role="img" aria-label="E-posta">
-<rect width="172" height="48" rx="24" fill="#FFA99E"/>
-<g stroke="#0C162E" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(27 24) scale(.77)"><rect x="-13" y="-10" width="26" height="20" rx="4"/><path d="M-12-8L0 2 12-8"/></g><path d="M139 30l12-12m-10 0h10v10"/></g>
-<text x="85" y="31" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="-.4" font-weight="bold" fill="#0C162E">E-posta</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="80" viewBox="0 0 392 80" role="img" aria-label="E-posta">
+<rect x=".9" y=".9" rx="8" width="390" height="78" stroke-width="1.8" stroke="#bfd0d5" fill="#d4e9df"/>
+<g stroke="#132d3a" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+ <g transform="translate(48 40)"><rect x="-16" y="-12" width="32" height="24" rx="3"/><path d="M-15-10L0 2 15-10"/></g>
+ <path d="M333 51l22-22m-20 0h20v20" stroke="#274865"/>
+</g>
+<text x="92" y="53" font-family="Helvetica Neue,Arial,sans-serif" font-size="37" font-weight="bold" fill="#132d3a" letter-spacing="-.5">E-posta</text>
 </svg>
